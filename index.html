@@ -61,7 +61,7 @@ nav a:hover,nav a[aria-current]{background:rgb(255 255 255/.24)}
 .svc a:last-child{border-bottom:1px solid var(--line)}
 .svc strong{font-size:clamp(26px,3vw,38px);font-weight:500;letter-spacing:-.035em;line-height:1.1}.svc span{color:var(--soft)}
 .svc svg,.more svg{width:26px;justify-self:end;transition:transform .25s}.svc a:hover svg{transform:translateX(8px)}
-.tint{background:#fdf1dc}.big h2{max-width:26ch;line-height:1.16}.big p{max-width:48ch;margin-top:32px;font-size:19px;color:var(--soft)}
+.tint{background:#fdf1dc}.big h2{max-width:26ch;line-height:1.16}.sub{margin-top:18px;font-size:19px;color:var(--soft)}.flush{padding-top:0}.wide{display:block;width:100%;height:auto;border-radius:18px;margin-top:clamp(40px,5vw,72px)}.types{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 22px;margin-top:clamp(32px,4vw,56px)}.n3{grid-template-columns:repeat(3,minmax(0,1fr))}.types a{text-decoration:none;display:block}.types img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:14px}.types strong{display:block;margin-top:16px;font-size:21px;font-weight:500;letter-spacing:-.02em}.types span{display:block;color:var(--soft);font-size:16px;line-height:1.5;margin-top:4px}.types em{display:inline-block;margin-top:10px;font-style:normal;font-weight:500;font-size:16px;border-bottom:1.5px solid}.types a:hover em{color:#2f5fc4}.cap{margin-top:28px;font-size:14px;color:var(--soft)}.care{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 48px;margin-top:clamp(36px,4vw,60px)}.care p{margin-top:8px;color:var(--soft);font-size:16px}.big p{max-width:48ch;margin-top:32px;font-size:19px;color:var(--soft)}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px;margin-top:clamp(40px,5vw,72px)}.steps p{margin-top:10px;color:var(--soft);font-size:16px}
 .why{grid-template-columns:repeat(3,minmax(0,1fr))}.steps li{border-top:1px solid var(--ink);padding-top:20px}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(48px,8vw,120px)}.two h2{font-size:clamp(28px,3vw,38px)}
@@ -77,8 +77,8 @@ fieldset input{position:absolute;opacity:0}fieldset label:has(:checked){backgrou
 .grp label{font-size:15px;color:var(--soft)}
 .grp input,.grp select{display:block;width:100%;height:50px;margin-top:6px;padding:0 14px;border:1px solid #c6ccd8;border-radius:12px;background:#fff;color:var(--ink);font:400 16px "Instrument Sans",system-ui,sans-serif}
 .act{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;justify-content:center}.note{font-size:15px;color:var(--soft);margin-top:18px;text-align:center}
-@media(max-width:1000px){#menu{display:inline-flex}nav{display:none;position:absolute;top:100%;left:16px;right:16px;margin-top:10px;flex-direction:column;background:#fff;color:var(--ink);border-radius:18px;padding:10px;box-shadow:0 18px 50px rgb(10 20 50/.25)}nav.open{display:flex}nav a{font-size:19px;padding:12px 16px}nav a:hover,nav a[aria-current]{background:#eef0f5}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:640px){.sw,fieldset{grid-template-columns:repeat(2,minmax(0,1fr))}.quote{display:none}.svc a{grid-template-columns:minmax(0,1fr) 30px}.svc span{grid-row:2}.svc svg{grid-row:1/3;grid-column:2}.two,dl div,.steps{grid-template-columns:minmax(0,1fr)}.sw small{font-size:13px;line-height:1.25}.sw button{font-size:17px;padding:10px 4px}footer .in>div{flex:1 1 100%}}
+@media(max-width:1000px){#menu{display:inline-flex}nav{display:none;position:absolute;top:100%;left:16px;right:16px;margin-top:10px;flex-direction:column;background:#fff;color:var(--ink);border-radius:18px;padding:10px;box-shadow:0 18px 50px rgb(10 20 50/.25)}nav.open{display:flex}nav a{font-size:19px;padding:12px 16px}nav a:hover,nav a[aria-current]{background:#eef0f5}.steps,.types,.care{grid-template-columns:repeat(2,minmax(0,1fr))}.n3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.sw,fieldset{grid-template-columns:repeat(2,minmax(0,1fr))}.quote{display:none}.svc a{grid-template-columns:minmax(0,1fr) 30px}.svc span{grid-row:2}.svc svg{grid-row:1/3;grid-column:2}.two,dl div,.steps,.care{grid-template-columns:minmax(0,1fr)}.types{gap:28px 14px}.types span{font-size:15px}.n3{grid-template-columns:minmax(0,1fr)}.sw small{font-size:13px;line-height:1.25}.sw button{font-size:17px;padding:10px 4px}footer .in>div{flex:1 1 100%}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
@@ -97,15 +97,14 @@ fieldset input{position:absolute;opacity:0}fieldset label:has(:checked){backgrou
 
 <main>
 <div id="v-home">
-<section class="band"><div class="in"><h2 class="head">Engage us for one service, or combine several</h2><div class="svc"></div></div></section>
+<section class="band"><div class="in"><h2 class="head">Our services</h2><p class="sub">Request one service, or combine several under one point of contact.</p><div class="svc"></div></div></section>
 <section class="band tint"><div class="in"><h2>Why work with 1Mille</h2><ul class="steps why"></ul></div></section>
 <section class="band"><div class="in"><h2>How it works</h2><ol class="steps"></ol></div></section>
 </div>
 <div id="v-service" hidden></div>
 <div id="v-how" hidden><section class="band"><div class="in"><h2>Four steps</h2><ol class="steps"></ol></div></section>
-<section class="band tint"><div class="in"><h2>Common questions</h2><dl>
+<section class="band tint"><div class="in"><h2>FAQ</h2><dl>
 <div><dt>Can we ask for only one service?</dt><dd>Yes. Choose any service on its own, or combine several in one request.</dd></div>
-<div><dt>Who delivers the work?</dt><dd>We coordinate it with partners in Egypt chosen for the job. Your quote says who is responsible for each part.</dd></div>
 <div><dt>What if we don't have every detail yet?</dt><dd>Send what you know. The city, the dates and a rough number are enough to start, and we'll ask for the rest.</dd></div>
 <div><dt>How is the price set?</dt><dd>Each request is quoted on its own, based on location, dates, quantity and standard. The quote shows what is included and how long it stays valid.</dd></div>
 </dl></div></section></div>
@@ -125,27 +124,40 @@ const city=['City',['Cairo','New Administrative Capital','Giza','Alexandria','Ai
 const S={
 property:{n:'Property',on:1,f:[city,['Type',['Furnished apartment','Unfurnished apartment','Villa','Office','Other']],['Number of units','number'],['Rental period',['Under 1 month','1 to 3 months','3 to 12 months','Over 1 year']]],
 h:'Corporate housing and offices',p:'Places for your staff, management and project teams to live and work in Egypt.',
-a:'We search, shortlist and arrange viewings, then negotiate the terms on your behalf. You only see places worth your time.',
-t:'For short assignments and long-term operations, from one apartment to space for a whole team.'},
-vehicles:{n:'Vehicles',on:1,f:[city,['Type',['Sedan','SUV','Van','Minibus','Mixed']],['Number of vehicles','number'],['Period',['One day','Up to 1 week','Up to 1 month','Longer']]],
+o:['We find the property and handle the process, from your first brief to move-in','Finding a property in a new country takes local knowledge and a lot of time. We do that work for you, so your staff can start their jobs instead of chasing agents.'],
+c:['Types of property',[['property-furnished','Furnished apartment','Ready to move into, for short and long stays.','Modern apartment buildings around a garden in Cairo'],['property-unfurnished','Unfurnished apartment','For longer leases, fitted out the way you want.','Apartment block with balconies in Cairo'],['property-villa','Villa','For management, families or a shared team house.','Sand-colored villa with wooden window screens in Egypt'],['property-office','Office','Space for a small branch or a full team.','Nile City towers in Cairo at night']]],
+w:[['Search and shortlist','We look for places that match your location, budget and dates, and send you a short list.'],['Viewings','We arrange visits in person, or by video if your team has not arrived yet.'],['Lease negotiation','We negotiate the rent, deposit and conditions with the owner or agent.'],['Contract coordination','We coordinate the paperwork with the owner, and you see every term before you sign.'],['Move-in','We go through the property with you at handover and note its condition.'],['Extensions and changes','When your plans change, we help you extend, add units or move.']],
+u:[['Relocating employees','A home that is ready when they land.'],['Project teams','Several units in the same building or area.'],['New branches','An office, and housing for the people who will run it.']],
+q:[['How long can we rent for?','From less than a month to more than a year. Availability and price depend on the city, the season and the property.'],['Can you place a whole team close together?','Tell us how many people you have, and we will look for units in the same building or area.'],['Can we see a property before we arrive?','Yes. We can arrange a viewing by video.'],['What do you need from us to start?','The city, the move-in date, the number of people and a budget range.']]},
+vehicles:{n:'Vehicles',on:1,f:[city,['Type',['Sedan','SUV','Van','Minibus','Mixed']],['Number of vehicles','number'],['Period',['One day','Up to 1 week','Up to 1 month','3 months','6 months','Longer']]],
 h:'Corporate vehicles',p:'Business transport in Egypt, planned around your schedule.',
-a:'From one airport transfer to daily transport for a whole project. We match the vehicle to the job and coordinate every trip.',
-t:'For executives, visiting guests and project teams, by the day, the week or the month.'},
+o:['One vehicle or a full group, for a day or for months','Your people need to reach the office, the site and the airport on time. We match the vehicles to the job, set the schedule with you and coordinate the bookings.'],
+c:['Types of vehicle',[['vehicle-sedan','Sedan','For daily commutes, meetings and airport trips.','White sedan on a street in Cairo'],['vehicle-suv','SUV','For management, site visits and longer roads.','White SUV on a street in Cairo'],['vehicle-van','Van','For small teams travelling with luggage.','Blue and white van in Sharm El Sheikh'],['vehicle-minibus','Minibus','For staff transport, groups and event guests.','White Toyota minibus near the Giza pyramids']]],
+w:[['Airport transfers','Pickup and drop-off for staff, visitors and guests, planned around their flights.'],['Staff transport','Regular trips between home, the office and the site.'],['Executive transport','A dedicated vehicle for management and visiting guests.'],['Project vehicles','Vehicles for the length of your project, with the number adjusted as it grows.'],['Event transport','Guests collected, dropped off and taken back on schedule.'],['Trips between cities','Travel from Cairo to Alexandria, Ain Sokhna and other cities.']],
+u:[['Visiting teams','Everything arranged before the flight lands.'],['Project companies','Daily transport for staff and site visits.'],['Executives and guests','A reliable car for the full stay.']],
+q:[['How long can we book for?','From one day to 3 months, 6 months or longer.'],['Is a driver included?','We can arrange vehicles with a driver. Tell us your working hours, and the quote will show what is covered.'],['Can we change the number of vehicles later?','Yes. Tell us what changed, and we will update the plan and the quote.'],['Do you cover cities outside Cairo?','Tell us the city and the dates, and we will confirm what is available there.']]},
 events:{n:'Events',f:[['Date','date'],['Type',['Company dinner','Reception','Opening or launch','Meeting or conference','Other']],['Number of guests','number'],city],
 h:'Corporate events',p:'Hospitality for your clients, partners and staff.',
-a:'You host your guests and we handle the rest: the venue, the suppliers and the coordination on the day.',
-t:'For anything from a small dinner to a full reception.'},
-support:{n:'Support',f:[city,['Support needed',['Arrival and settling in','Finding local suppliers','Day-to-day coordination','Other']],['Number of people','number'],['Start date','date']],
+o:['One team to plan the event and run the day','A good event starts with its purpose: who is coming, and what should they leave with? We plan around that, book the venue and suppliers, and coordinate everything on the day.'],
+c:['Types of event',[['event-dinner','Company dinner','For clients, partners or your own team.','Restaurant overlooking the sea in Alexandria'],['event-reception','Reception','An evening to host guests and meet people.','Garden terrace facing the pyramids in Giza'],['event-launch','Opening or launch','To introduce your company or a new office.','The Nile in Cairo at sunset']]],
+w:[['Venue search','Options that fit your guest list, budget and date, from hotels to restaurants on the Nile.'],['Catering','Menus agreed with you, including any dietary needs.'],['Supplier coordination','One contact for the venue, the catering and everyone else involved.'],['Guest transport','Vehicles for guests who need to be collected.'],['Event schedule','A clear plan of what happens, when, and who is responsible.'],['On the day','Someone on site to coordinate, so you can stay with your guests.']],
+u:[['Client hospitality','Dinners and evenings that build the relationship.'],['Staff events','Time together for teams based in Egypt.'],['Company openings','A proper introduction to partners and the local market.']],
+q:[['How early should we contact you?','As early as you can, because good venues book up. If your date is close, send it anyway and we will tell you what is possible.'],['What size of event can you arrange?','Tell us the number of guests, and we will suggest venues that fit.'],['Can you arrange only the venue?','Yes. You can ask for the venue alone or the full event.']]},
+support:{n:'Support',f:[city,['Support needed',['Arrival and settling in','Day-to-day coordination','Other']],['Number of people','number'],['Start date','date']],
 h:'Arrival and business support',p:'Local help for companies and staff who are new to Egypt.',
-a:'We help your people settle in, find reliable local suppliers and solve the practical things that slow a new team down.',
-t:'If you need something that is not listed here, ask. We will tell you plainly whether we can arrange it.'}};
-const L={property:['Property','Housing and offices','We search, shortlist, arrange viewings and negotiate the terms, close to where your people need to be.','Corporate housing and offices'],vehicles:['Vehicles','Business transport','From one airport pickup to daily transport for a whole project.','Corporate vehicles'],events:['Events','Corporate hospitality','We book the venue and suppliers, plan it with you, and coordinate the day itself.','Corporate events'],support:['Support','Arrival and local help','We help new teams settle in, find reliable suppliers and get practical things done.','Arrival and business support']};
-const why=[['We know the local market','We know the areas, the going rates and the suppliers, and we negotiate for you in Arabic.'],['One partner for several services','One contact, one request and one plan, however many services you combine.'],['Tailored to your company','No fixed packages. Each proposal is built around your team, your dates and your budget.']];
+o:['A local contact for the practical side of working in Egypt','The first weeks in a new country are full of small problems that take time away from work. We help your people settle in and take care of those tasks.'],
+img:['support-cairo','The Nile and central Cairo seen from above'],
+w:[['Arrival planning','Flights, transport and housing lined up before your team lands.'],['Airport welcome','Someone to meet your staff and take them to where they are staying.'],['Settling in','Help with the basics, such as a phone line, the area and daily needs.'],['Day-to-day requests','One person to call when something needs to be solved locally.'],['Translation help','Support with everyday conversations and messages in Arabic.'],['Service coordination','Housing, vehicles and events managed in one plan.']],
+u:[['First-time companies','Sending people to Egypt with no office here yet.'],['Relocating staff','Employees and families moving for work.'],['Short visits','Management and technical teams here for a few days or weeks.']],
+q:[['Can we book support without another service?','Yes. It works on its own or together with housing, vehicles and events.'],['What if we need something that is not listed?','Ask us. We will tell you plainly whether we can arrange it.'],['When should we contact you?','Before your team travels, so that housing and transport are ready when they arrive.']]}};
+const L={property:['Property','Housing and offices','We search, shortlist, arrange viewings and negotiate the terms, right where your people need to be.','Corporate housing and offices'],vehicles:['Vehicles','Business transport','From one airport pickup to daily transport and events.','Corporate vehicles'],events:['Events','Corporate hospitality','We book the venue and suppliers, plan it with you, and coordinate the day itself.','Corporate events'],support:['Support','Arrival and local help','We help new teams settle in and get practical things done.','Arrival and business support']};
+const why=[['We know the local market','We are based in Cairo and know the areas, the going rates and the suppliers, so you reach the right option faster and at a fair price.'],['One partner for many services','One contact, one request and one plan, however many services you want to combine.'],['Tailored to your company','We plan around your team size, locations, budget and dates, and adjust when your needs change.']];
 const arrow='<svg viewBox="0 0 26 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 10h23M16 2l8 8-8 8"/></svg>';
-const steps=[['Send your request','Choose the services and give us the city, dates and numbers.'],['We check the details','One person contacts you to confirm what you need.'],['You receive a quote','It lists the options, the price and what is included.'],['We arrange it','After you approve, we coordinate everything and stay your contact.']];
-$('.why').innerHTML=why.map(([a,b])=>`<li><h3>${a}</h3><p>${b}</p></li>`).join('');
+const steps=[['Send us your request','Choose the services and give us the city, dates and numbers.'],['We check the details','One person contacts you to confirm what you need.'],['You receive a quote','It lists the options, the price and what is included.'],['We arrange it','After you approve, we coordinate everything from start to finish.']];
+$('#v-home .why').innerHTML=why.map(([a,b])=>`<li><h3>${a}</h3><p>${b}</p></li>`).join('');
 $$('ol.steps').forEach(o=>o.innerHTML=steps.map(([a,b])=>`<li><h3>${a}</h3><p>${b}</p></li>`).join(''));
-$('.svc').innerHTML=Object.entries(L).map(([k,l])=>`<a href="#${k}"><strong>${l[3]}</strong><span>${l[2]}</span>${arrow}</a>`).join('');
+const rows=x=>Object.entries(L).filter(([k])=>k!=x).map(([k,l])=>`<a href="#${k}"><strong>${l[3]}</strong><span>${l[2]}</span>${arrow}</a>`).join('');
+$('.svc').innerHTML=rows();
 $('.sw').innerHTML=Object.entries(L).map(([k,l])=>`<button type="button" id="sw-${k}" data-s="${k}">${l[0]}<small>${l[1]}</small></button>`).join('');
 const scene=k=>{$('#hero').dataset.s=k;$$('.sw button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s==k));$('.low p').textContent=L[k][2]};
 $$('.sw button').forEach(b=>b.onclick=()=>scene(b.dataset.s));
@@ -177,7 +189,7 @@ ${palm(92,520,1.15,18)}${palm(236,640,.8,-14)}${palm(1500,500,1.2,-22)}${palm(13
 
 $('fieldset').innerHTML=Object.entries(S).map(([k,s])=>`<label><input type="checkbox" id="on-${k}" ${s.on?'checked':''}>${s.n}</label>`).join('');
 $('#groups').innerHTML=Object.entries(S).map(([k,s])=>`<div class="grp" id="g-${k}"><b>${s.n}</b>${s.f.map(([l,t],i)=>`<label>${l}${Array.isArray(t)?`<select id="${k}-${i}">${t.map(o=>`<option>${o}</option>`).join('')}</select>`:`<input id="${k}-${i}" type="${t}" ${t=='number'?'min="1" inputmode="numeric" placeholder="e.g. 3"':''}>`}</label>`).join('')}</div>`).join('');
-const text=()=>'Hello 1Mille,\n\nOur company needs the following in Egypt:\n\n'+Object.keys(S).filter(k=>$('#on-'+k).checked).map(k=>S[k].n+'\n'+S[k].f.map(([l],i)=>`- ${l}: ${$(`#${k}-${i}`).value||'to be confirmed'}`).join('\n')).join('\n\n')+'\n\nCompany:\nContact name:\nPhone or WhatsApp:\nOther details:\n';
+const text=()=>['Hello 1Mille,','Our company needs the following in Egypt:',...Object.keys(S).filter(k=>$('#on-'+k).checked).flatMap(k=>['',S[k].n.toUpperCase(),...S[k].f.map(([l],i)=>`${l}: ${$(`#${k}-${i}`).value||'to be confirmed'}`)]),'','OUR DETAILS','Company:','Contact name:','Phone or WhatsApp:','Other details:'].join('\r\n\r\n');
 const upd=()=>{for(const k in S)$('#g-'+k).hidden=!$('#on-'+k).checked;$('#mail').href=`mailto:${TO}?subject=${encodeURIComponent('Request for services in Egypt')}&body=${encodeURIComponent(text())}`};
 $('#req').addEventListener('input',upd);$('#req').addEventListener('submit',e=>e.preventDefault());
 $('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(text());$('#msg').textContent='Copied. Paste it into an email to '+TO+' or a WhatsApp message.'}catch{$('#msg').textContent='Copying is blocked here. Please write to '+TO+'.'}};
@@ -187,7 +199,12 @@ const home=$('h1').innerHTML;
 let last='';
 const go=(first,to)=>{let r=to??location.hash.slice(1);if(!S[r]&&!['how','contact'].includes(r))r='home';
 const s=S[r],v=s?'service':r,h=$('h1'),p=$('.say p');
-if(s)$('#v-service').innerHTML=`<section class="band big"><div class="in"><h2>${s.a}</h2><p>${s.t}</p></div></section>`;
+if(s)$('#v-service').innerHTML=`<section class="band big"><div class="in"><h2>${s.o[0]}</h2><p>${s.o[1]}</p>${s.img?`<img class="wide" src="${s.img[0]}.jpg" alt="${s.img[1]}" width="1800" height="771">`:''}</div></section>
+${s.c?`<section class="band flush"><div class="in"><h2>${s.c[0]}</h2><div class="types n${s.c[1].length}">${s.c[1].map(([i,n,d,alt])=>`<a href="#contact" data-t="${r}" data-v="${n}"><img src="${i}.jpg" alt="${alt}" width="900" height="675" loading="lazy"><strong>${n}</strong><span>${d}</span><em>Request this</em></a>`).join('')}</div><p class="cap">Photos taken in Egypt, shown as examples.</p></div></section>`:''}
+<section class="band tint"><div class="in"><h2>What we take care of</h2><ul class="care">${s.w.map(([a,b])=>`<li><h3>${a}</h3><p>${b}</p></li>`).join('')}</ul></div></section>
+<section class="band"><div class="in"><h2>Who it is for</h2><ul class="steps why">${s.u.map(([a,b])=>`<li><h3>${a}</h3><p>${b}</p></li>`).join('')}</ul></div></section>
+<section class="band flush"><div class="in"><h2>FAQ</h2><dl>${s.q.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></div></section>
+<section class="band flush"><div class="in"><h2>Other services</h2><div class="svc">${rows(r)}</div></div></section>`;
 for(const x of ['home','service','how','contact'])$('#v-'+x).hidden=x!=v;
 if(s)h.textContent=s.h;else if(r=='how')h.textContent='One request, one contact';else if(r=='contact')h.textContent='Send us your request';else h.innerHTML=home;
 p.hidden=r=='home';p.textContent=s?s.p:r=='how'?'Ask for one service or several. Nothing is booked until you approve the quote.':'Choose what you need below and the form writes the email for you.';
@@ -196,7 +213,7 @@ scene(s?r:r=='contact'?'vehicles':'property');
 if(r=='contact'&&S[last]){for(const j in S)$('#on-'+j).checked=j==last;upd()}last=r;
 $$('nav a').forEach(a=>a.hash=='#'+r?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));menu(false);
 if(first!==true){scrollTo(0,0);h.focus({preventScroll:true})}};
-document.addEventListener('click',e=>{const a=e.target.closest?.('a[href^="#"]');if(!a||e.metaKey||e.ctrlKey)return;e.preventDefault();const t=a.getAttribute('href').slice(1);try{history.pushState(null,'','#'+t)}catch{}go(false,t)});
+document.addEventListener('click',e=>{const a=e.target.closest?.('a[href^="#"]');if(!a||e.metaKey||e.ctrlKey)return;e.preventDefault();if(a.dataset.t)$(`#${a.dataset.t}-1`).value=a.dataset.v;const t=a.getAttribute('href').slice(1);try{history.pushState(null,'','#'+t)}catch{}go(false,t)});
 addEventListener('popstate',()=>go());addEventListener('hashchange',()=>go());upd();go(true);
 }</script>
 
