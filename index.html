@@ -27,7 +27,7 @@ h1:focus{outline:0}a{color:inherit}
 #hero[data-s=support]{--m:#274a73;--far:#b9cfe0;--mid:#86a5bf;--near:#3f6283;--fore:#17324c;--wat:#a9d3e8;--w2:#6aa9d0}
 #hero[data-s=vehicles]{--t:#fff;--m:#f2dcd8;--far:#b7687a;--mid:#7d466a;--near:#472c52;--fore:#21162f;--wat:#e58f6a;--w2:#5b365c;--sail:#ffe3c4;--lit:.45;--mist:255,170,120}
 #hero[data-s=events]{--t:#fff;--m:#b9c8ea;--far:#2c4680;--mid:#1c3264;--near:#111f45;--fore:#070e22;--wat:#24417c;--w2:#0a1533;--sail:#9fb4dd;--lit:1;--mist:70,100,170}
-#hero.short{min-height:max(68svh,560px)}.short #art{transform:translateY(25%)}#hero.short .say{padding-top:36px}
+@media(min-aspect-ratio:18/10){#art{transform:translateY(9%)}}#hero.short{min-height:max(68svh,560px,44vw)}.short #art{transform:translateY(25%)}#hero.short .say{padding-top:36px}
 .sky{position:absolute;inset:0;z-index:-3;opacity:0;transition:opacity .9s}
 .sky.p{background:radial-gradient(60% 55% at 76% 66%,#fff3cf,#ffdf9e 35%,transparent 75%),linear-gradient(#a9c5e6,#dbe3e8 38%,#fbe6bd 72%)}
 .sky.c{background:radial-gradient(48% 46% at 50% 72%,#ffe0a3,#ff9d5c 40%,transparent 78%),linear-gradient(#2c3a72,#75508a 32%,#dd7672 58%,#ffab6b 78%)}
