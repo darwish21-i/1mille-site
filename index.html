@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d2354'/%3E%3Cpath d='M12 11l5-3v16' fill='none' stroke='%23ffdca6' stroke-width='3.500'/%3E%3C/svg%3E">
+<meta property="og:title" content="1Mille | Business support in Egypt">
+<meta property="og:description" content="Everything your team needs on the ground in Egypt.">
+<title>1Mille | Business support in Egypt</title>
+<meta name="description" content="1Mille arranges corporate housing, vehicles, events and local support for companies working in Egypt.">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}[hidden]{display:none!important}
+:root{color-scheme:light;--ink:#131c2e;--soft:#56607a;--line:#dfe2ea;--sun:#ffdca6}
+*{box-sizing:border-box;min-width:0}
+body{background:#fff;color:var(--ink);font:400 17px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0}ul,ol{padding:0;list-style:none}
+h1,h2{font-weight:500;letter-spacing:-.04em;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,70px)}h2{font-size:clamp(32px,4.2vw,54px)}h3{font-size:21px;font-weight:500;letter-spacing:-.02em;line-height:1.3}
+h1:focus{outline:0}a{color:inherit}
+:focus-visible{outline:3px solid #2f6bff;outline-offset:3px}
+.band,.bar{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.band{padding-block:clamp(72px,10vw,150px)}.in{max-width:1180px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 24px;border:0;border-radius:99px;background:var(--ink);color:#fff;font-family:inherit;font-size:16px;font-weight:500;line-height:1.2;text-decoration:none;cursor:pointer;transition:background .2s}
+.btn:hover{background:#33405c}.btn.line{background:none;color:var(--ink);box-shadow:inset 0 0 0 1px #b9c0ce}.btn.line:hover{background:#f1f3f7}
+#hero{--t:var(--ink);--m:#4d5b77;--far:#c3c6cd;--mid:#8f9bb0;--near:#46546e;--fore:#1f2b3f;--wat:#f0dfbb;--w2:#8db2d2;--sail:#fffaf0;--lit:0;--mist:255,244,224;position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;min-height:max(100vh,680px);min-height:max(100svh,680px);color:var(--t);transition:color .8s;background:#dfe4ea}
+#hero[data-s=support]{--m:#274a73;--far:#b9cfe0;--mid:#86a5bf;--near:#3f6283;--fore:#17324c;--wat:#a9d3e8;--w2:#6aa9d0}
+#hero[data-s=vehicles]{--t:#fff;--m:#f2dcd8;--far:#b7687a;--mid:#7d466a;--near:#472c52;--fore:#21162f;--wat:#e58f6a;--w2:#5b365c;--sail:#ffe3c4;--lit:.45;--mist:255,170,120}
+#hero[data-s=events]{--t:#fff;--m:#b9c8ea;--far:#2c4680;--mid:#1c3264;--near:#111f45;--fore:#070e22;--wat:#24417c;--w2:#0a1533;--sail:#9fb4dd;--lit:1;--mist:70,100,170}
+#hero.short{min-height:max(68svh,560px)}.short #art{transform:translateY(25%)}#hero.short .say{padding-top:36px}
+.sky{position:absolute;inset:0;z-index:-3;opacity:0;transition:opacity .9s}
+.sky.p{background:radial-gradient(60% 55% at 76% 66%,#fff3cf,#ffdf9e 35%,transparent 75%),linear-gradient(#a9c5e6,#dbe3e8 38%,#fbe6bd 72%)}
+.sky.c{background:radial-gradient(48% 46% at 50% 72%,#ffe0a3,#ff9d5c 40%,transparent 78%),linear-gradient(#2c3a72,#75508a 32%,#dd7672 58%,#ffab6b 78%)}
+.sky.e{background:radial-gradient(60% 34% at 62% 76%,#c4794e,transparent 75%),linear-gradient(#071333,#0f2a63 45%,#33508f 74%)}
+.sky.d{background:radial-gradient(50% 40% at 28% 78%,#fff,transparent 75%),linear-gradient(#5fa4e6,#a5cdf0 45%,#e6f1f6 76%)}[data-s=support] .d,[data-s=property] .p,[data-s=vehicles] .c,[data-s=events] .e{opacity:1}
+#art{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+#art .t{transition:fill .9s,stroke .9s}.lit{opacity:var(--lit);transition:opacity .9s}
+.fog{position:absolute;inset:auto 0 0;height:42%;z-index:-1;pointer-events:none;background:linear-gradient(transparent,rgba(var(--mist),.18) 45%,rgba(var(--mist),.5))}
+[data-s=events] .fog{background:linear-gradient(transparent,rgba(5,11,30,.75))}[data-s=vehicles] .fog{background:linear-gradient(transparent,rgba(45,22,52,.75))}
+.go{animation:go 38s linear infinite}.go.b{animation:back 46s linear infinite}
+@keyframes go{from{transform:translateX(-300px)}to{transform:translateX(1900px)}}@keyframes back{from{transform:translateX(1900px)}to{transform:translateX(-300px)}}
+.bar{display:flex;align-items:center;gap:12px;padding-top:22px;position:relative;z-index:3}
+.logo{font-size:24px;font-weight:600;letter-spacing:-.045em;text-decoration:none;flex:1}
+nav{display:flex;gap:6px}nav a{text-decoration:none;font-size:16px;letter-spacing:-.01em;padding:10px 13px;border-radius:99px}
+nav a:hover,nav a[aria-current]{background:rgb(255 255 255/.24)}
+.bar .r{flex:1;display:flex;justify-content:flex-end;gap:8px}
+.bar .btn{transition:background .6s,color .6s}
+[data-s=vehicles] .bar .btn,[data-s=events] .bar .btn{background:#fff;color:var(--ink)}
+#menu{display:none}
+.say{text-align:center;padding:clamp(40px,8vh,84px) max(5vw,16px) 0}.say h1{max-width:22ch;margin:auto}.say h1 span{color:var(--m);transition:color .8s}
+.say p{max-width:50ch;margin:20px auto 0;font-size:18px;text-wrap:balance}
+.low{margin-top:auto;padding:40px max(4vw,16px) clamp(22px,4vh,40px);text-align:center}
+.sw{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:820px;margin:auto;padding:4px;border-radius:16px;background:rgb(25 34 54/.5);border:1px solid rgb(255 255 255/.28)}
+.sw button{border:0;border-radius:12px;background:none;color:#fff;font:500 19px/1.25 "Instrument Sans",system-ui,sans-serif;letter-spacing:-.02em;padding:12px 8px;min-height:64px;cursor:pointer;transition:background .4s,color .4s}
+.sw small{display:block;font-size:14px;font-weight:400;letter-spacing:0;opacity:.85}
+.sw [aria-pressed=true]{background:var(--sun);color:var(--ink)}
+.low p{max-width:52ch;margin:18px auto 0;font-size:16px;line-height:1.5;color:var(--lowt,var(--ink));min-height:3em;text-wrap:balance}
+[data-s=vehicles] .low p,[data-s=events] .low p{--lowt:#fff}
+.head{max-width:22ch}.svc{margin-top:clamp(36px,5vw,72px)}
+.svc a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) 44px;gap:8px 40px;align-items:center;padding:clamp(26px,3.4vw,44px) 0;border-top:1px solid var(--line);text-decoration:none}
+.svc a:last-child{border-bottom:1px solid var(--line)}
+.svc strong{font-size:clamp(26px,3vw,38px);font-weight:500;letter-spacing:-.035em;line-height:1.1}.svc span{color:var(--soft)}
+.svc svg,.more svg{width:26px;justify-self:end;transition:transform .25s}.svc a:hover svg{transform:translateX(8px)}
+.tint{background:#fdf1dc}.big h2{max-width:26ch;line-height:1.16}.big p{max-width:48ch;margin-top:32px;font-size:19px;color:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px;margin-top:clamp(40px,5vw,72px)}.steps p{margin-top:10px;color:var(--soft);font-size:16px}
+.why{grid-template-columns:repeat(3,minmax(0,1fr))}.steps li{border-top:1px solid var(--ink);padding-top:20px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(48px,8vw,120px)}.two h2{font-size:clamp(28px,3vw,38px)}
+.list{margin-top:28px}.list li{padding:16px 0;border-top:1px solid var(--line)}
+dl{margin-top:48px}dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:8px 48px;padding:28px 0;border-top:1px solid var(--line)}dt{font-size:21px;font-weight:500;letter-spacing:-.02em;line-height:1.3}dd{color:var(--soft)}
+.night{background:#0d2354;color:#fff;text-align:center}.night h2{max-width:20ch;margin:0 auto 34px}.night .btn{background:var(--sun);color:var(--ink)}.night .btn:hover{background:#fff}
+footer.band{padding-block:64px}footer .in{display:flex;flex-wrap:wrap;gap:36px 64px;justify-content:space-between;color:var(--soft);font-size:16px}footer b{display:block;font-weight:500;font-size:18px;letter-spacing:-.02em;color:var(--ink);margin-bottom:8px}footer a{display:block;padding:8px 0;text-decoration:none}footer a:hover{color:var(--ink)}
+#req{max-width:760px;margin:auto}#req h2{text-align:center}
+fieldset{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin:36px 0 12px;padding:4px;border:0;border-radius:16px;background:#eef0f5}
+fieldset label{display:flex;align-items:center;justify-content:center;min-height:54px;border-radius:12px;font-size:18px;font-weight:500;letter-spacing:-.02em;cursor:pointer}
+fieldset input{position:absolute;opacity:0}fieldset label:has(:checked){background:var(--sun)}fieldset label:has(:focus-visible){outline:3px solid #2f6bff}
+.grp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:28px 0;border-bottom:1px solid var(--line)}.grp b{grid-column:1/-1;font-weight:500;font-size:21px;letter-spacing:-.02em}
+.grp label{font-size:15px;color:var(--soft)}
+.grp input,.grp select{display:block;width:100%;height:50px;margin-top:6px;padding:0 14px;border:1px solid #c6ccd8;border-radius:12px;background:#fff;color:var(--ink);font:400 16px "Instrument Sans",system-ui,sans-serif}
+.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;justify-content:center}.note{font-size:15px;color:var(--soft);margin-top:18px;text-align:center}
+@media(max-width:1000px){#menu{display:inline-flex}nav{display:none;position:absolute;top:100%;left:16px;right:16px;margin-top:10px;flex-direction:column;background:#fff;color:var(--ink);border-radius:18px;padding:10px;box-shadow:0 18px 50px rgb(10 20 50/.25)}nav.open{display:flex}nav a{font-size:19px;padding:12px 16px}nav a:hover,nav a[aria-current]{background:#eef0f5}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.sw,fieldset{grid-template-columns:repeat(2,minmax(0,1fr))}.quote{display:none}.svc a{grid-template-columns:minmax(0,1fr) 30px}.svc span{grid-row:2}.svc svg{grid-row:1/3;grid-column:2}.two,dl div,.steps{grid-template-columns:minmax(0,1fr)}.sw small{font-size:13px;line-height:1.25}.sw button{font-size:17px;padding:10px 4px}footer .in>div{flex:1 1 100%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<section id="hero" data-s="property">
+<div class="sky p"></div><div class="sky d"></div><div class="sky c"></div><div class="sky e"></div>
+<svg id="art" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Drawing of the Cairo skyline on the Nile"></svg>
+<div class="fog"></div>
+<div class="bar"><a class="logo" href="#home">1Mille</a>
+<nav id="nav" aria-label="Main"><a href="#home">Home</a><a href="#property">Property</a><a href="#vehicles">Vehicles</a><a href="#events">Events</a><a href="#support">Support</a><a href="#how">How it works</a><a href="#contact">Contact</a></nav>
+<div class="r"><a class="btn quote" href="#contact">Get a quote</a><button class="btn" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button></div></div>
+<div class="say"><h1 tabindex="-1">Everything your team needs <span>on the ground in</span> Egypt</h1><p hidden></p></div>
+<div class="low"><div class="sw" role="group" aria-label="Choose a service"></div><p aria-live="polite"></p></div>
+</section>
+
+<main>
+<div id="v-home">
+<section class="band"><div class="in"><h2 class="head">Engage us for one service, or combine several</h2><div class="svc"></div></div></section>
+<section class="band tint"><div class="in"><h2>Why work with 1Mille</h2><ul class="steps why"></ul></div></section>
+<section class="band"><div class="in"><h2>How it works</h2><ol class="steps"></ol></div></section>
+</div>
+<div id="v-service" hidden></div>
+<div id="v-how" hidden><section class="band"><div class="in"><h2>Four steps</h2><ol class="steps"></ol></div></section>
+<section class="band tint"><div class="in"><h2>Common questions</h2><dl>
+<div><dt>Can we ask for only one service?</dt><dd>Yes. Choose any service on its own, or combine several in one request.</dd></div>
+<div><dt>Who delivers the work?</dt><dd>We coordinate it with partners in Egypt chosen for the job. Your quote says who is responsible for each part.</dd></div>
+<div><dt>What if we don't have every detail yet?</dt><dd>Send what you know. The city, the dates and a rough number are enough to start, and we'll ask for the rest.</dd></div>
+<div><dt>How is the price set?</dt><dd>Each request is quoted on its own, based on location, dates, quantity and standard. The quote shows what is included and how long it stays valid.</dd></div>
+</dl></div></section></div>
+<div id="v-contact" hidden><section class="band"><form id="req">
+<h2>What do you need?</h2><fieldset aria-label="Services"></fieldset><div id="groups"></div>
+<div class="act"><a class="btn" id="mail" href="mailto:operations@1mille.com">Open as email</a><button class="btn line" id="copy" type="button">Copy request</button></div>
+<p class="note" id="msg" role="status">Goes to operations@1mille.com. You can edit the email before you send it.</p>
+</form></section>
+<section class="band tint"><div class="in"><h2>Contact us</h2><dl><div><dt>Email</dt><dd><a href="mailto:operations@1mille.com">operations@1mille.com</a></dd></div><div><dt>Phone</dt><dd><a href="tel:+201003070300">+20 100 307 0300</a></dd></div><div><dt>Location</dt><dd>Cairo, Egypt</dd></div></dl></div></section></div>
+</main>
+<section class="band night" id="end"><h2>Your business, at home in Egypt</h2><a class="btn" href="#contact">Talk to us</a></section>
+<footer class="band"><div class="in"><div><b>1Mille</b><span>Cairo, Egypt</span></div><div><b>Services</b><a href="#property">Property</a><a href="#vehicles">Vehicles</a><a href="#events">Events</a><a href="#support">Support</a></div><div><b>Contact us</b><a href="mailto:operations@1mille.com">operations@1mille.com</a><a href="tel:+201003070300">+20 100 307 0300</a></div></div></footer>
+
+<script>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],TO='operations@1mille.com';
+const city=['City',['Cairo','New Administrative Capital','Giza','Alexandria','Ain Sokhna','Other']];
+const S={
+property:{n:'Property',on:1,f:[city,['Type',['Furnished apartment','Unfurnished apartment','Villa','Office','Other']],['Number of units','number'],['Rental period',['Under 1 month','1 to 3 months','3 to 12 months','Over 1 year']]],
+h:'Corporate housing and offices',p:'Places for your staff, management and project teams to live and work in Egypt.',
+a:'We search, shortlist and arrange viewings, then negotiate the terms on your behalf. You only see places worth your time.',
+t:'For short assignments and long-term operations, from one apartment to space for a whole team.'},
+vehicles:{n:'Vehicles',on:1,f:[city,['Type',['Sedan','SUV','Van','Minibus','Mixed']],['Number of vehicles','number'],['Period',['One day','Up to 1 week','Up to 1 month','Longer']]],
+h:'Corporate vehicles',p:'Business transport in Egypt, planned around your schedule.',
+a:'From one airport transfer to daily transport for a whole project. We match the vehicle to the job and coordinate every trip.',
+t:'For executives, visiting guests and project teams, by the day, the week or the month.'},
+events:{n:'Events',f:[['Date','date'],['Type',['Company dinner','Reception','Opening or launch','Meeting or conference','Other']],['Number of guests','number'],city],
+h:'Corporate events',p:'Hospitality for your clients, partners and staff.',
+a:'You host your guests and we handle the rest: the venue, the suppliers and the coordination on the day.',
+t:'For anything from a small dinner to a full reception.'},
+support:{n:'Support',f:[city,['Support needed',['Arrival and settling in','Finding local suppliers','Day-to-day coordination','Other']],['Number of people','number'],['Start date','date']],
+h:'Arrival and business support',p:'Local help for companies and staff who are new to Egypt.',
+a:'We help your people settle in, find reliable local suppliers and solve the practical things that slow a new team down.',
+t:'If you need something that is not listed here, ask. We will tell you plainly whether we can arrange it.'}};
+const L={property:['Property','Housing and offices','We search, shortlist, arrange viewings and negotiate the terms, close to where your people need to be.','Corporate housing and offices'],vehicles:['Vehicles','Business transport','From one airport pickup to daily transport for a whole project.','Corporate vehicles'],events:['Events','Corporate hospitality','We book the venue and suppliers, plan it with you, and coordinate the day itself.','Corporate events'],support:['Support','Arrival and local help','We help new teams settle in, find reliable suppliers and get practical things done.','Arrival and business support']};
+const why=[['We know the local market','We know the areas, the going rates and the suppliers, and we negotiate for you in Arabic.'],['One partner for several services','One contact, one request and one plan, however many services you combine.'],['Tailored to your company','No fixed packages. Each proposal is built around your team, your dates and your budget.']];
+const arrow='<svg viewBox="0 0 26 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 10h23M16 2l8 8-8 8"/></svg>';
+const steps=[['Send your request','Choose the services and give us the city, dates and numbers.'],['We check the details','One person contacts you to confirm what you need.'],['You receive a quote','It lists the options, the price and what is included.'],['We arrange it','After you approve, we coordinate everything and stay your contact.']];
+$('.why').innerHTML=why.map(([a,b])=>`<li><h3>${a}</h3><p>${b}</p></li>`).join('');
+$$('ol.steps').forEach(o=>o.innerHTML=steps.map(([a,b])=>`<li><h3>${a}</h3><p>${b}</p></li>`).join(''));
+$('.svc').innerHTML=Object.entries(L).map(([k,l])=>`<a href="#${k}"><strong>${l[3]}</strong><span>${l[2]}</span>${arrow}</a>`).join('');
+$('.sw').innerHTML=Object.entries(L).map(([k,l])=>`<button type="button" id="sw-${k}" data-s="${k}">${l[0]}<small>${l[1]}</small></button>`).join('');
+const scene=k=>{$('#hero').dataset.s=k;$$('.sw button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s==k));$('.low p').textContent=L[k][2]};
+$$('.sw button').forEach(b=>b.onclick=()=>scene(b.dataset.s));
+
+/* Cairo skyline */
+let seed=7;const R=(a,b)=>{seed=(seed*16807)%2147483647;return a+(b-a)*seed/2147483647};
+const win=(x,y,w,h,d,p)=>{let s='';for(let i=x+5;i<x+w-6;i+=d)for(let j=y+8;j<y+h-8;j+=d*1.3)if(R(0,1)<p)s+=`M${i.toFixed(1)} ${j.toFixed(1)}h${(d*.42).toFixed(1)}v${(d*.6).toFixed(1)}h-${(d*.42).toFixed(1)}z`;return `<path class="lit" fill="#ffcf82" d="${s}"/>`};
+const row=(base,a,b,c,p)=>{let s='',w2='';for(let x=-10;x<1610;){const w=R(26,64),h=R(a,b),y=base-h;s+=`M${x} ${base}V${y}h${w}V${base}z`;if(R(0,1)<.4)s+=`M${x+w*.3} ${y}v-9h${w*.3}v9z`;w2+=p?win(x,y,w,h,8,p):'';x+=w+R(-4,7)}return `<path class="t" fill="var(${c})" d="${s}"/>`+w2};
+const tower=(x,w,h,p)=>`<path class="t" fill="var(--near)" d="M${x} 690V${690-h}h${w}V690z"/><path fill="#fff" opacity=".09" d="M${x+w*.68} 690V${690-h}h${w*.32}V690z"/>`+win(x,690-h,w,h,10,p);
+const minaret=x=>`<path d="M${x-7} 640V520h14v120zM${x-9} 520h18v-5h-18zM${x-5} 515v-46h10v46zM${x-7} 469h14v-4h-14zM${x-4.5} 465L${x} 418l4.500 47z"/>`;
+const palm=(x,y,s,l)=>{let f='';for(const [a,b,c,d] of [[-95,-38,-128,34],[-70,-72,-118,-16],[-30,-88,-70,-62],[34,-86,76,-58],[72,-70,122,-10],[94,-34,126,40],[-54,-14,-84,62],[54,-12,82,64]])f+=`M0 0Q${a} ${b} ${c} ${d}Q${a*.72} ${b*.5+8} 0 9z`;return `<g class="t" fill="var(--fore)" transform="translate(${x} ${y}) scale(${s})"><path d="M-6 0Q${l} 170 ${l*.4-9} 460h22Q${l+16} 170 7 0z"/><path d="${f}"/></g>`};
+const boat=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><path class="t" fill="var(--sail)" d="M0 0Q26-52 50-104Q66-44 58 0z"/><path class="t" fill="var(--fore)" d="M-26 4H76Q66 20 44 20H2Q-16 18-26 4z"/><path class="t" fill="var(--w2)" opacity=".5" d="M-14 25H66L50 31H4zM4 36H54L44 40H14z"/></g>`;
+const car=(x,c)=>`<g transform="translate(${x} 0)"><path fill="${c}" d="M0 685v-6q0-2 3-2l5-1 6-6h14l7 6 6 1q3 1 3 4v4z"/><path fill="#fff" opacity=".45" d="M11 676l4-4h5v4zM22 672h5l5 4h-10z"/><circle cx="10" cy="685" r="3.600" fill="#0d1220"/><circle cx="34" cy="685" r="3.600" fill="#0d1220"/><circle class="lit" cx="44" cy="681" r="2.600" fill="#fff0c4"/><circle class="lit" cx="0" cy="681" r="2" fill="#ff5a4d"/></g>`;
+let br='',lamps='',rip='';for(let x=60;x<1600;x+=185)br+=`M${x} 700h26l-5 44h-16z`;
+for(let x=30;x<1600;x+=92)lamps+=`<path class="t" stroke="var(--fore)" stroke-width="2" fill="none" d="M${x} 688v-24h8"/><circle class="lit" cx="${x+9}" cy="665" r="3.500" fill="#ffe0a0"/><path class="lit" fill="#ffcf82" opacity=".5" d="M${x+6} 716h6v${R(26,66).toFixed(0)}h-6z"/>`;
+for(let i=0;i<46;i++){const y=R(722,890),w=R(30,150)*(y-660)/170;rip+=`M${R(0,1560).toFixed(0)} ${y.toFixed(0)}h${w.toFixed(0)}v2h-${w.toFixed(0)}z`}
+let lat='';for(let y=450;y<676;y+=15)lat+=`M968 ${y+15}l24-15M992 ${y+15}l-24-15`;
+$('#art').innerHTML=`<defs><linearGradient id="wg" x1="0" y1="0" x2="0" y2="1"><stop class="t" stop-color="var(--wat)"/><stop offset="1" stop-color="var(--w2)"/></linearGradient></defs>
+${row(690,60,135,'--far',0)}${row(690,38,98,'--mid',.3)}
+<g class="t" fill="var(--near)"><path d="M440 690Q520 628 600 622H765Q850 630 930 690z"/><path d="M618 640V584h124v56zM634 584v-14h92v14zM640 570a40 40 0 0 1 80 0zM678 531h4v-16h-4zM616 588a17 17 0 0 1 34 0zM710 588a17 17 0 0 1 34 0z"/>${minaret(600)}${minaret(760)}</g>
+<path class="lit" fill="#ffcf82" d="M630 640v-22a6 6 0 0 1 12 0v22zM654 640v-22a6 6 0 0 1 12 0v22zM694 640v-22a6 6 0 0 1 12 0v22zM718 640v-22a6 6 0 0 1 12 0v22zM646 581h6v-7h-6zM662 581h6v-7h-6zM678 581h6v-7h-6zM694 581h6v-7h-6zM710 581h6v-7h-6z"/>
+${tower(228,74,196,.5)}${tower(318,52,142,.5)}${tower(1130,60,150,.5)}${tower(1204,84,224,.5)}${tower(1302,56,128,.5)}
+<g><path class="t" fill="var(--near)" d="M962 690L970 446Q962 432 954 420H1006Q998 432 990 446L998 690zM958 416h44v-8h-44zM966 404h28v-9h-28zM978 395h4v-46h-4z"/><path stroke="#fff" opacity=".22" stroke-width="1.400" fill="none" d="${lat}"/><path class="lit" fill="#ffcf82" d="M958 417h44v-3h-44z"/><circle class="lit" cx="980" cy="349" r="3" fill="#ff6a5a"/></g>
+<rect y="696" width="1600" height="204" fill="url(#wg)"/><path fill="#fff" opacity=".28" d="${rip}"/>
+<path class="t" fill="var(--fore)" d="M0 687h1600v13H0z${br}"/>${lamps}
+<g class="go">${car(0,'#f4f5f7')}${car(210,'#1b2333')}${car(-190,'#8d2f2a')}</g><g class="go b"><g transform="scale(-1 1)">${car(0,'#1b2333')}${car(240,'#dfe3ea')}</g></g>
+${boat(296,800,.85)}${boat(1262,822,1)}
+${palm(92,520,1.15,18)}${palm(236,640,.8,-14)}${palm(1500,500,1.2,-22)}${palm(1372,650,.75,14)}`;
+
+$('fieldset').innerHTML=Object.entries(S).map(([k,s])=>`<label><input type="checkbox" id="on-${k}" ${s.on?'checked':''}>${s.n}</label>`).join('');
+$('#groups').innerHTML=Object.entries(S).map(([k,s])=>`<div class="grp" id="g-${k}"><b>${s.n}</b>${s.f.map(([l,t],i)=>`<label>${l}${Array.isArray(t)?`<select id="${k}-${i}">${t.map(o=>`<option>${o}</option>`).join('')}</select>`:`<input id="${k}-${i}" type="${t}" ${t=='number'?'min="1" inputmode="numeric" placeholder="e.g. 3"':''}>`}</label>`).join('')}</div>`).join('');
+const text=()=>'Hello 1Mille,\n\nOur company needs the following in Egypt:\n\n'+Object.keys(S).filter(k=>$('#on-'+k).checked).map(k=>S[k].n+'\n'+S[k].f.map(([l],i)=>`- ${l}: ${$(`#${k}-${i}`).value||'to be confirmed'}`).join('\n')).join('\n\n')+'\n\nCompany:\nContact name:\nPhone or WhatsApp:\nOther details:\n';
+const upd=()=>{for(const k in S)$('#g-'+k).hidden=!$('#on-'+k).checked;$('#mail').href=`mailto:${TO}?subject=${encodeURIComponent('Request for services in Egypt')}&body=${encodeURIComponent(text())}`};
+$('#req').addEventListener('input',upd);$('#req').addEventListener('submit',e=>e.preventDefault());
+$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(text());$('#msg').textContent='Copied. Paste it into an email to '+TO+' or a WhatsApp message.'}catch{$('#msg').textContent='Copying is blocked here. Please write to '+TO+'.'}};
+const menu=o=>{$('#nav').classList.toggle('open',o);$('#menu').setAttribute('aria-expanded',o)};
+$('#menu').onclick=()=>menu(!$('#nav').classList.contains('open'));addEventListener('keydown',e=>e.key=='Escape'&&menu(false));
+const home=$('h1').innerHTML;
+let last='';
+const go=(first,to)=>{let r=to??location.hash.slice(1);if(!S[r]&&!['how','contact'].includes(r))r='home';
+const s=S[r],v=s?'service':r,h=$('h1'),p=$('.say p');
+if(s)$('#v-service').innerHTML=`<section class="band big"><div class="in"><h2>${s.a}</h2><p>${s.t}</p></div></section>`;
+for(const x of ['home','service','how','contact'])$('#v-'+x).hidden=x!=v;
+if(s)h.textContent=s.h;else if(r=='how')h.textContent='One request, one contact';else if(r=='contact')h.textContent='Send us your request';else h.innerHTML=home;
+p.hidden=r=='home';p.textContent=s?s.p:r=='how'?'Ask for one service or several. Nothing is booked until you approve the quote.':'Choose what you need below and the form writes the email for you.';
+$('#hero').classList.toggle('short',r!='home');$('.low').hidden=r!='home';$('#end').hidden=r=='contact';
+scene(s?r:r=='contact'?'vehicles':'property');
+if(r=='contact'&&S[last]){for(const j in S)$('#on-'+j).checked=j==last;upd()}last=r;
+$$('nav a').forEach(a=>a.hash=='#'+r?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));menu(false);
+if(first!==true){scrollTo(0,0);h.focus({preventScroll:true})}};
+document.addEventListener('click',e=>{const a=e.target.closest?.('a[href^="#"]');if(!a||e.metaKey||e.ctrlKey)return;e.preventDefault();const t=a.getAttribute('href').slice(1);try{history.pushState(null,'','#'+t)}catch{}go(false,t)});
+addEventListener('popstate',()=>go());addEventListener('hashchange',()=>go());upd();go(true);
+}</script>
+
+</body>
+</html>
